@@ -1,0 +1,6 @@
+{
+  "name": "Meeting Intelligence & Project Automation System",
+  "description": "A multi-stage AI system that converts meeting transcripts into structured requirements, SoW, and sprint plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
